@@ -13,4 +13,5 @@
 ## Pages
 
 - [Home and waitlist](https://getnodo.eu/): what nodo does, screens, tools, data sources, FAQ
+- [Film, 45 seconds](https://getnodo.eu/video/nodo-intro.mp4): an animated intro to nodo, music only, no voice-over
 - [Privacy notice](https://getnodo.eu/privacy.html): how the waitlist handles email addresses
