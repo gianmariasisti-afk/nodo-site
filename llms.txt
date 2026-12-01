@@ -1,6 +1,6 @@
 # nodo
 
-> nodo is a mobile directory of the people behind EU policy: who holds which role in the European Parliament, the European Commission and the Council of the EU, where 28 EU files stand, and who is working on each one. It is an independent app built in Brussels, available on the App Store (https://apps.apple.com/app/idAPPLEID), with Google Play to follow.
+> nodo is a mobile directory of the people behind EU policy: who holds which role in the European Parliament, the European Commission and the Council of the EU, where 28 EU files stand, and who is working on each one. It is an independent app built in Brussels, available on the App Store (https://apps.apple.com/app/id6833657394), with Google Play to follow.
 
 - Audience: public affairs, policy and communications professionals working with the EU institutions.
 - Coverage: all 720 MEPs (committees, contacts, offices, accredited assistants, plenary speeches, written questions, rapporteur roles, committee votes); the 27 Commissioners with their full cabinets and each adviser's responsibilities; the 27 Council delegations with their Ambassadors and Deputies (the Council does not publish its working-party attachés); 28 EU legislative files, each mapped to rapporteurs, shadows, the lead Commissioner, cabinet staff and the Council working party, with committee dates and votes; every other Parliament file has an automatic page.
