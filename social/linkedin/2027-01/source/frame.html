@@ -1,0 +1,13 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:Outfit;src:url(outfit-latin-400-normal.woff2)}
+@font-face{font-family:Figtree;src:url(figtree-latin-500-normal.woff2)}
+*{box-sizing:border-box}html,body{margin:0;width:1080px;height:1350px;background:#0E1B4D;overflow:hidden}
+.wm{position:absolute;left:80px;top:65px;height:44px;width:132px;object-fit:contain;object-position:left}
+.pill{position:absolute;right:80px;top:64px;height:46px;padding:0 22px;border-radius:23px;background:#333039;color:#F5B800;font:500 22px/46px Figtree}
+.pill:before{content:"";display:inline-block;width:14px;height:14px;border-radius:7px;background:#F5B800;margin-right:12px;vertical-align:-1px}
+.cap{position:absolute;left:80px;right:80px;top:128px;font:400 62px/68px Outfit;letter-spacing:-1.6px;color:#F3F1EA}.cap i{font-style:normal;color:#F5B800}
+.btn{position:absolute;background:#8d9099;border-radius:3px;width:6px}
+.ph{position:absolute;left:289px;top:284px;width:500px;height:1051px;border-radius:84px;background:#000;border:3px solid #a4a7ae}
+</style><img class=wm src=wm.svg><div class=pill id=p></div><div class=cap id=c></div>
+<div class=btn style="left:284px;top:494px;height:40px"></div><div class=btn style="left:284px;top:560px;height:72px"></div><div class=btn style="left:284px;top:651px;height:72px"></div><div class=btn style="left:788px;top:590px;height:114px"></div>
+<div class=ph></div><script>const q=new URLSearchParams(location.search);p.textContent=q.get('pill');c.innerHTML=q.get('cap').replace(/\.$/,'<i>.</i>')</script>
