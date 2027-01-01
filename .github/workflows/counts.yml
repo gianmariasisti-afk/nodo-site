@@ -1,0 +1,30 @@
+name: Update the numbers
+
+# Every Monday: MEPs, cabinet staff, seats by group and files by stage on the home page, from nodo's own data
+# (tools/update-counts.mjs).
+
+on:
+  schedule:
+    - cron: "17 11 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  counts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: node tools/update-counts.mjs
+      - name: Commit
+        run: |
+          git diff --quiet -- index.html && { echo "Nothing new."; exit 0; }
+          git config user.name "nodo-data bot"
+          git config user.email "actions@users.noreply.github.com"
+          git commit -q -m "Numbers from nodo's data $(date -u +%F)" index.html
+          git push -q
